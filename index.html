@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shuvra Nil Barua</title>
+  <meta name="description" content="Professional portfolio" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#7c5cff; --glass: rgba(255,255,255,0.04);
+      --text:#e6eef8;
+    }
+    [data-theme="light"]{
+      --bg:#f6f8fb; --card:#ffffff; --muted:#5b6b7a; --accent:#5b6cff; --glass: rgba(10,14,20,0.03);
+      --text:#0b1220;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Inter',system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff8a5b);display:flex;align-items:center;justify-content:center;font-weight:800;color:white;box-shadow:0 6px 18px rgba(11,15,24,0.6)}
+    .nav{display:flex;gap:12px;align-items:center}
+    .btn{background:linear-gradient(90deg,var(--accent),#ff6b8a);border:none;color:white;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;color:var(--text);cursor:pointer}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:32px;align-items:center;margin-top:28px}
+    .card{background:var(--card);padding:26px;border-radius:16px;box-shadow:0 6px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+    h1{margin:0;font-size:34px}
+    p.lead{color:var(--muted);margin-top:10px;line-height:1.5}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+    .skill{background:var(--glass);padding:8px 12px;border-radius:999px;font-weight:600;color:var(--text)}
+
+    .profile-card{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+    .avatar{width:160px;height:160px;border-radius:20px;overflow:hidden;display:block;box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .stat-row{display:flex;gap:10px;margin-top:12px}
+    .stat{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:8px 12px;border-radius:12px}
+
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+    .project{padding:16px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0 0 8px 0}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+
+    .contact{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+    .input, textarea{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(0,0,0,0.08);background:transparent;color:var(--text);outline:none}
+
+    footer{margin-top:40px;color:var(--muted);text-align:center}
+
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.projects{grid-template-columns:1fr}}
+
+    /* small animations */
+    .fade-up{opacity:0;transform:translateY(10px);animation:fadeUp .7s forwards}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body data-theme="dark">
+  <div class="container">
+    <div class="topbar fade-up">
+      <div class="brand">
+        <div class="logo">SNB</div>
+        <div>
+          <div style="font-weight:800">Shuvra NIL Barua </div>
+          <div style="font-size:12px;color:var(--muted)">Electrical & Electronics Student • Cyber Security Expart.</div>
+        </div>
+      </div>
+      <div class="nav">
+        <button class="ghost" id="themeToggle">Light</button>
+        <a href="#contact" class="btn">Contact</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="card fade-up" style="animation-delay:0.05s">
+        <h1>Hello — I'm <span style="color:var(--accent)">Shuvra</span></h1>
+        <p class="lead">As an EEE student, I am passionate about exploring the world of electrical systems, electronics, and circuit design. Alongside this, I have a growing interest in Cyber Security—focusing on network protection, ethical hacking, and data security. By combining knowledge of hardware systems with modern security practices, I aim to build innovative solutions that are both efficient and secure.</p>
+
+        <div class="skills" aria-hidden>
+          <div class="skill">Proteus</div>
+          <div class="skill">C / C++</div>
+          <div class="skill">PCB Design</div>
+          <div class="skill">HTML/CSS/JS</div>
+          <div class="skill">Canva</div>
+          <div class="skill">Kali</div>
+          <div class="skill">Nmap</div>
+        </div>
+
+        <div style="display:flex;gap:10px;margin-top:18px">
+          <a class="btn" href="#projects">See projects</a>
+          <a class="ghost" href="mailto:youremail@example.com">shuvrabaruanil23@gmail.com</a>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:13px">Download CV — <a class="ghost" href="#" onclick="downloadCV()">PDF</a></div>
+      </div>
+
+      <aside class="card profile-card fade-up" style="animation-delay:0.1s">
+        <div class="avatar"><img src="./image/photo_2025-09-19_19-35-27.jpg" alt="profile photo"></div>
+        <div style="font-weight:700">Shuvra Nil Barua</div>
+        <div style="color:var(--muted);font-size:14px">EEE Student • Project Builder • Cyber Security Expart</div>
+        <div class="stat-row">
+          <div class="stat"><div style="font-weight:700">5+</div><div style="font-size:12px;color:var(--muted)">Projects</div></div>
+          <div class="stat"><div style="font-weight:700">1</div><div style="font-size:12px;color:var(--muted)">Internships</div></div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="projects">
+      <h2 style="margin-top:34px">Selected projects</h2>
+      <div class="projects">
+        <div class="project fade-up" style="animation-delay:0.12s">
+          <h3>Induction Motor Controller</h3>
+          <p>Simulation and design of a speed controller for induction motors using PID and V/f techniques. Tools: Proteus, MATLAB.</p>
+        </div>
+        <div class="project fade-up" style="animation-delay:0.14s">
+          <h3>Digital Counter (Mod-9)</h3>
+          <p>Synchronous JK flip-flop based mod-9 counter with seven-segment display driver and debounced switches.</p>
+        </div>
+        <div class="project fade-up" style="animation-delay:0.16s">
+          <h3>PCB Power Supply</h3>
+          <p>Custom PCB design for a regulated power supply with short-circuit protection and thermal monitoring.</p>
+        </div>
+        <div class="project fade-up" style="animation-delay:0.18s">
+          <h3>Portfolio Website</h3>
+          <p>This website — responsive and themed with dark/light toggle. Single-page HTML, easy to deploy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 style="margin-top:28px">About me</h2>
+      <div class="card" style="margin-top:12px">
+        <p class="lead">I am an enthusiastic learner combining the worlds of Electrical & Electronics Engineering (EEE) and Cyber Security. My EEE background gives me strong knowledge in circuit design, motor control, power electronics, and digital systems, while my Cyber Security experience builds skills in ethical hacking, network defense, and data protection.
+By working on projects such as induction motor controllers, digital counters, and PCB power supplies, alongside exploring penetration testing, secure networking, and system hardening, I aim to create solutions that are not only technically efficient but also cyber-resilient.My  Skills are Circuit Simulation & PCB Design (Proteus, MATLAB, Multisim),Programming (C, C++, Python, JavaScript),Cyber Security (Ethical Hacking, Kali Linux, Network Security Tools)
+My vision is to merge engineering innovation with digital security, ensuring that the systems I design are both powerful and protected.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 style="margin-top:28px">Contact</h2>
+      <div class="card" style="margin-top:12px">
+        <form class="contact" onsubmit="handleForm(event)">
+          <input class="input" placeholder="Your name" id="cname" required>
+          <input class="input" placeholder="Your email" id="cemail" type="email" required>
+          <textarea rows="5" placeholder="Message" id="cmsg" required></textarea>
+          <div style="display:flex;gap:10px">
+            <button class="btn" type="submit">Send</button>
+            <a class="ghost" href="https://www.linkedin.com/in/shuvra-nil-b-280372256/" target="_blank">LinkedIn</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      Built with ♥ — Replace with your links • © <span id="year"></span>
+    </footer>
+  </div>
+
+  <script>
+    // theme
+    const themeToggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    function updateThemeUI(){
+      const theme = document.body.getAttribute('data-theme');
+      themeToggle.textContent = theme === 'dark' ? 'Light' : 'Dark';
+    }
+    themeToggle.addEventListener('click', ()=>{
+      const next = document.body.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.body.setAttribute('data-theme', next);
+      updateThemeUI();
+    });
+    updateThemeUI();
+
+    // simple CV download (placeholder): creates a basic text PDF-like file
+    function downloadCV(){
+      const cv = `YOUR NAME\nElectrical & Electronics Student\nProjects: Induction Motor Controller, Mod-9 Counter, PCB Power Supply`;
+      const blob = new Blob([cv],{type:'text/plain'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = 'CV.txt'; document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    // contact form (no backend) — opens mailto as fallback
+    function handleForm(e){
+      e.preventDefault();
+      const name = document.getElementById('cname').value;
+      const email = document.getElementById('cemail').value;
+      const msg = document.getElementById('cmsg').value;
+      const subject = encodeURIComponent('Portfolio contact from ' + name);
+      const body = encodeURIComponent(msg + '\n\nContact: ' + email);
+      window.location.href = `mailto:youremail@example.com?subject=${subject}&body=${body}`;
+    }
+
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // reveal animations on load
+    window.addEventListener('load', ()=>{
+      document.querySelectorAll('.fade-up').forEach((el,i)=>{ el.style.animationDelay = (i*80)+'ms'; el.classList.add('fade-up'); });
+    });
+  </script>
+</body>
+</html>
